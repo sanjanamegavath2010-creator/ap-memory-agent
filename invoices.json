@@ -1,0 +1,8 @@
+[
+  {"invoice_id": "INV001", "supplier_id": "S01", "quantity": 100, "billed_amount": 1000, "note": "clean"},
+  {"invoice_id": "INV002", "supplier_id": "S02", "quantity": 200, "billed_amount": 11000, "note": "clean"},
+  {"invoice_id": "INV003", "supplier_id": "S01", "quantity": 100, "billed_amount": 1050, "note": "extra Rs 50 delivery charge (rain)"},
+  {"invoice_id": "INV004", "supplier_id": "S03", "quantity": 50, "billed_amount": 2400, "note": "clean"},
+  {"invoice_id": "INV005", "supplier_id": "S04", "quantity": 30, "billed_amount": 4200, "note": "clean"},
+  {"invoice_id": "INV006", "supplier_id": "S01", "quantity": 100, "billed_amount": 1050, "note": "same rain charge again"}
+]

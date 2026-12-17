@@ -1,0 +1,7 @@
+[
+  {"supplier_id": "S01", "name": "Ramesh Snacks", "item": "Samosa", "unit_price": 10, "max_delivery_charge": 0},
+  {"supplier_id": "S02", "name": "Lakshmi Dairy", "item": "Milk (litre)", "unit_price": 55, "max_delivery_charge": 0},
+  {"supplier_id": "S03", "name": "Sri Rice Traders", "item": "Rice (kg)", "unit_price": 48, "max_delivery_charge": 100},
+  {"supplier_id": "S04", "name": "Balaji Oil Mills", "item": "Cooking oil (litre)", "unit_price": 140, "max_delivery_charge": 100},
+  {"supplier_id": "S05", "name": "Deccan Spices", "item": "Red chilli (kg)", "unit_price": 220, "max_delivery_charge": 50}
+]
